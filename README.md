@@ -1,0 +1,1 @@
+Simple Socket.IO relay server. Run `npm install` then `npm start`.
